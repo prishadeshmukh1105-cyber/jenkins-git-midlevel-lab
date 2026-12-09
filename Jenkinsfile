@@ -10,7 +10,7 @@ pipeline {
         AWS_ACCESS_KEY_ID     = credentials('aws-access-key-id')
         AWS_SECRET_ACCESS_KEY = credentials('aws-secret-access-key')
         AWS_DEFAULT_REGION    = 'ap-southeast-2'
-        S3_BUCKET             = 'jenkins-s3-practical-yourname-123'
+        S3_BUCKET             = 'jenkins-git-lab-prisha-2026'
     }
 
     stages {
